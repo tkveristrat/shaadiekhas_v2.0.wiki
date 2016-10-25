@@ -4,12 +4,12 @@ The basis of Shaadi-e-Khas is that organizing weddings is a complex process with
 We can decompose the platform into (1) a wedding platform, and (2) beyond wedding platform. The wedding platform anchors the "couples" to our platform. Beyond wedding (life management?) platform keeps the "couples" returning to our platform for managing post-married life tasks, events, (anything else?).
 
 # Wedding management platform
-The wedding platform can further be decomposed into three parts roughly reflecting stages of a wedding: (1) Pre-wedding, (2) During wedding, and (3) Post-wedding.
-
 Features:
 * Calendar for couples to meet with various vendors or schedule a venue.
 * Dashboard that displays progress of each scheduled vendor or service a la Dominos's pizza preparation progress meter.
 * Allow communication between couples and vendors within our platform. Our client should never have to go outside the platform. If the client are communicating externally via phone, we could get them back on the platform by something like issue resolution only if the communication was through platform and therefore recorded in our db.
+
+The wedding platform can further be decomposed into roughly the following three phases: (1) Pre-wedding, (2) During wedding, and (3) Post-wedding.
 
 ## Pre-wedding
 Here we could have a community of couples getting married around the same time or around the same venue. Perhaps have in-person and maybe online workshops/tutorials/meetups for couples getting married with vendors. This might make our platform attractive for the vendors and couples.

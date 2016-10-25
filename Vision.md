@@ -1,5 +1,5 @@
 # Top level vision
-The basis of Shaadi-e-Khas is that organizing weddings is a complex process with many moving parts. We want to provide a platform for connecting couples getting married with wedding services.
+The basis of Shaadi-e-Khas is that organizing weddings is a complex process with many moving parts. We want to provide a platform that connects couples getting married with wedding services. After wedding we want to keep the couple engaged 
 
 We can decompose the platform into (1) a wedding platform, and (2) beyond wedding platform. The wedding platform anchors the "couples" to our platform. Beyond wedding (life management?) platform keeps the "couples" returning to our platform for managing post-married life tasks, events, (anything else?).
 
@@ -27,6 +27,9 @@ Features:
 Priest, food, what else?
 
 ## Post-wedding
+Here we can grow users by funneling the couple's wedding attendees to the platform. One way to do that is to provide a fantastic photo and video viewing platform. The post-wedding phase of the wedding platform can have a different design than the pre-wedding and during wedding phases. The post-wedding phase could display a design made from pictures and videos that were taken during the wedding.
+
+Here we also get an opportunity to transition from wedding platform to life management platform.
 
 ### Vendors
 Travel, hotel, create photo album, thank you notes, what else?

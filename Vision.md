@@ -9,6 +9,7 @@ The wedding platform can further be decomposed into three parts roughly reflecti
 Features:
 * Calendar for couples to meet with various vendors or schedule a venue.
 * Dashboard that displays progress of each scheduled vendor or service a la Dominos's pizza preparation progress meter.
+* Allow communication between couples and vendors within our platform. Our client should never have to go outside the platform. If the client are communicating externally via phone, we could get them back on the platform by something like issue resolution only if the communication was through platform and therefore recorded in our db.
 
 ## Pre-wedding
 Here we could have a community of couples getting married around the same time or around the same venue. Perhaps have in-person and maybe online workshops/tutorials/meetups for couples getting married with vendors. This might make our platform attractive for the vendors and couples.

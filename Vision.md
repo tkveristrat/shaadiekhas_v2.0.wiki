@@ -23,6 +23,9 @@ Possible vendors are ... parties, bachelor party, bachelorette party, food, drin
 Features:
 * Facility to directly load pictures and videos.
 * Multiple ways to organize the pictures and videos, for example by "arrival", "ceremony", "post-ceremony", or by group pictures, selfies, and individual pictures.
+* Have a way to share picture live. Wedding attendees registered with SEK will get live notifications when pictures are taken.
+* We could also have live streaming of the wedding for those guests that cannot attend.
+* How do we handle those guest who cannot attend? Do we allow the couple to send a gift or order food for the people who cannot attend?
 
 ### Vendors
 Priest, food, what else?

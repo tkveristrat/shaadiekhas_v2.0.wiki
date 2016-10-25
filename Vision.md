@@ -8,6 +8,7 @@ Features:
 * Calendar for couples to meet with various vendors or schedule a venue.
 * Dashboard that displays progress of each scheduled vendor or service a la Dominos's pizza preparation progress meter.
 * Allow communication between couples and vendors within our platform. Our client should never have to go outside the platform. If the client are communicating externally via phone, we could get them back on the platform by something like issue resolution only if the communication was through platform and therefore recorded in our db.
+* Wedding template according to a price range. The user can then eliminate certain options that are not needed.
 
 The wedding platform can further be decomposed into roughly the following three phases: (1) Pre-wedding, (2) During wedding, and (3) Post-wedding.
 
